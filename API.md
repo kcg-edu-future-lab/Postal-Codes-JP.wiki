@@ -6,5 +6,9 @@
   - api/cities/26102
   - api/cities/pref/26
 - Towns
+  - api/towns?name=万寿&kana=じゅう
+  - api/towns/city/26102
 - PostalCodes
+  - api/postalcodes/601-80
 - Search
+  - api/search?q=京都+四条
