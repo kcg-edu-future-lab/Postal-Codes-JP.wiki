@@ -1,5 +1,5 @@
 - Prefs
-  - api/prefs?name=都&kana=きょう
+  - api/prefs?name=都&kana=ふ
   - api/prefs/26
 - Cities
   - api/cities?name=京&kana=ぎょう
