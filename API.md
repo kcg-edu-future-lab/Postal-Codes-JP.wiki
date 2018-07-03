@@ -1,0 +1,10 @@
+- Prefs
+  - api/prefs?name=都&kana=きょう
+  - api/prefs/26
+- Cities
+  - api/cities?name=京&kana=ぎょう
+  - api/cities/26102
+  - api/cities/pref/26
+- Towns
+- PostalCodes
+- Search
