@@ -9,6 +9,6 @@
   - api/towns?name=万寿&kana=じゅう
   - api/towns/city/26102
 - PostalCodes
-  - api/postalcodes/601-80
+  - api/postalcodes/602-00
 - Search
-  - api/search?q=京都+四条
+  - api/search?q=京都+しじょう
