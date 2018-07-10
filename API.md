@@ -12,3 +12,11 @@
   - api/postalcodes/602-00
 - Search
   - api/search?q=京都+しじょう
+
+### 別の案
+- Cities
+  - api/cities?prefcode=26&name=京&kana=ぎょう
+  - api/cities/pref/26?name=京&kana=ぎょう
+- Towns
+  - api/towns?citycode=26102&name=万寿&kana=じゅう
+  - api/towns/city/26102?name=万寿&kana=じゅう
